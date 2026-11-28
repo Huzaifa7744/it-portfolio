@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[HUZAIFA] | IT Portfolio</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    
+    /* 14. Navigation */
+    header { background: var(--primary); color: #fff; position: sticky; top: 0; z-index: 100; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    header a.logo { font-weight: 700; font-size: 1.2rem; color: #fff; text-decoration: none; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { color: #fff; }
+
+    /* Layout & Cards */
+    section { padding: 3.5rem 5%; max-width: 1050px; margin: auto; }
+    h2 { color: var(--primary); font-size: 1.6rem; margin-bottom: 1.2rem; border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 0.25rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.65rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; margin-top: 0.5rem; border: none; cursor: pointer; }
+    .btn:hover { opacity: 0.9; }
+    .tag { display: inline-block; background: #e0e7ff; color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; margin: 0.2rem 0.2rem 0 0; }
+
+    /* 01. Hero */
+    .hero { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; padding-top: 4rem; }
+    .hero img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid var(--accent); background: #cbd5e1; }
+    .hero h1 { font-size: 2.2rem; color: var(--primary); }
+    .hero .headline { color: var(--accent); font-weight: 600; font-size: 1.1rem; margin: 0.3rem 0 0.8rem; }
+
+    /* 13. Contact Form */
+    form { display: flex; flex-direction: column; gap: 0.8rem; max-width: 500px; }
+    input, textarea { padding: 0.7rem; border: 1px solid var(--border); border-radius: 6px; font-family: inherit; }
+
+    /* 14. Footer */
+    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 2rem 5%; margin-top: 2rem; font-size: 0.9rem; }
+    footer a { color: #93c5fd; text-decoration: none; margin: 0 0.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- 14. NAVIGATION -->
+  <header>
+    <a href="#home" class="logo">[HUZAIFA]</a>
+    <nav aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#case-study">Case Study</a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 01. HOME / HERO -->
+    <section id="home" class="hero">
+        <img src="img/WhatsApp Image 2026-11-27 at 9.04.13 PM.jpeg" alt="Portrait of [Your Full Name]" />
+      <div>
+        <h1>[HUZAIFA]</h1>
+        <p class="headline">IT Undergraduate | Cloud Computing & Web Development Enthusiast</p>
+        <p>Building responsive web applications and exploring cloud deployment workflows at the University of Sindh, Jamshoro.</p>
+        <a href="#projects" class="btn">View Projects</a>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT ME & 03. CAREER OBJECTIVE -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p><strong>Biography & Interests:</strong> I am an Information Technology student at the University of Sindh, Jamshoro, passionate about cloud infrastructure, modern web technologies, and solving real-world problems through clean code. My core strengths include analytical problem-solving, continuous learning, and collaborative teamwork.</p>
+        <br />
+        <p><strong>Career Objective:</strong> Seeking entry-level opportunities or internships in Cloud Computing, DevOps, or Full-Stack Web Development where I can apply my academic foundation in software engineering and cloud deployment to build scalable systems.</p>
+      </div>
+    </section>
+
+    <!-- 04. EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+        <p><strong>University of Sindh, Jamshoro</strong> — Department of Information Technology</p>
+        <p><em>2024 – Present (Expected 2028)</em></p>
+        <p><strong>Relevant Coursework:</strong> Cloud Computing, Web Engineering, Database Management Systems, Data Structures & Algorithms, Computer Networks, Operating Systems.</p>
+      </div>
+    </section>
+
+    <!-- 05. TECHNICAL SKILLS -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Languages & Frontend</h3>
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Java</span>
+        </div>
+        <div class="card">
+          <h3>Cloud & DevOps Tools</h3>
+          <span class="tag">Git & GitHub</span><span class="tag">Vercel</span><span class="tag">Netlify</span><span class="tag">Linux Basics</span>
+        </div>
+        <div class="card">
+          <h3>Databases & OS</h3>
+          <span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Windows</span><span class="tag">Ubuntu Linux</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. PROJECTS PORTFOLIO (At least 3 required) -->
+    <section id="projects">
+      <h2>Projects Portfolio</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Cloud-Deployed IT Portfolio</h3>
+          <p><strong>Problem:</strong> Needed a centralized, publicly accessible platform to showcase academic work.</p>
+          <p><strong>Solution:</strong> Built a responsive single-page site and configured automated CI/CD deployment from GitHub to Vercel.</p>
+          <p><strong>Tech:</strong> HTML, CSS, GitHub, Vercel</p>
+          <p><a href="https://github.com/yourusername/it-portfolio" target="_blank">GitHub Repo</a></p>
+        </div>
+        <div class="card">
+          <h3>2. [Academic Project Title, e.g., Student Attendance System]</h3>
+          <p><strong>Problem:</strong> Manual attendance tracking caused record delays.</p>
+          <p><strong>Solution:</strong> Developed a CRUD database application to log and filter student attendance records.</p>
+          <p><strong>Tech:</strong> Python / PHP, MySQL, HTML/CSS</p>
+          <p><a href="https://github.com/yourusername/project-2" target="_blank">GitHub Repo</a></p>
+        </div>
+        <div class="card">
+          <h3>3. [Personal/Lab Project Title, e.g., Task Tracker Web App]</h3>
+          <p><strong>Problem:</strong> Needed a lightweight tool to manage semester assignment deadlines.</p>
+          <p><strong>Solution:</strong> Created an interactive browser-based task manager using LocalStorage.</p>
+          <p><strong>Tech:</strong> HTML5, CSS3, JavaScript</p>
+          <p><a href="https://github.com/yourusername/project-3" target="_blank">GitHub Repo</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. PROJECT CASE STUDY -->
+    <section id="case-study">
+      <h2>Featured Project Case Study</h2>
+      <div class="card">
+        <h3>Case Study: Automated Cloud Portfolio Deployment</h3>
+        <ul>
+          <li><strong>Role:</strong> Sole Developer & Cloud Administrator</li>
+          <li><strong>Process & Choices:</strong> Chose semantic HTML5 and CSS Grid/Flexbox for zero-dependency fast loading and mobile responsiveness. Used Git for version control.</li>
+          <li><strong>Challenges:</strong> Ensuring relative file paths for assets and the PDF resume resolved properly on Linux-based cloud servers.</li>
+          <li><strong>Outcome:</strong> Achieved instant global availability with automatic redeployment on every <code>git push</code> to the main branch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 08. EXPERIENCE, 09. CERTIFICATIONS, 10. ACHIEVEMENTS -->
+    <section id="experience">
+      <h2>Experience, Courses & Achievements</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Academic Experience</h3>
+          <p><strong>Lab & Team Projects — Dept. of IT</strong></p>
+          <p>Collaborated on database design labs, network configuration exercises, and Git-based source code management.</p>
+        </div>
+        <div class="card">
+          <h3>Certifications & Courses</h3>
+          <ul>
+            <li>Cloud Computing Coursework (University of Sindh)</li>
+            <li>[Add any completed Coursera/Cisco/FreeCodeCamp course or write "Currently completing: AWS Cloud Practitioner Essentials"]</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Achievements & Awards</h3>
+          <ul>
+            <li>[e.g., Participated in Department Coding Competition 2025]</li>
+            <li>[e.g., Consistent academic standing in BSIT program]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. RESUME / CV & 12. PROFILES -->
+    <section id="resume">
+      <h2>Resume & Professional Profiles</h2>
+      <div class="card">
+        <p>Download my current Curriculum Vitae or inspect my code repositories online:</p>
+        <a href="Professional IT Resume.pdf" download class="btn">Download CV (PDF)</a>
+        <a href="https://github.com/Huzaifa7744" target="_blank" class="btn" style="background:#0f172a;">GitHub Profile</a>
+        <a href="https://www.linkedin.com/" target="_blank" class="btn" style="background:#0284c7;">LinkedIn Profile</a>
+      </div>
+    </section>
+
+    <!-- 13. CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="card">
+        <p>Interested in collaborating on IT projects or internships? Send a message below or email me directly at <a href="mailto:your.email@example.com">your.email@example.com</a>.</p>
+        <br />
+        <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. FOOTER -->
+  <footer>
+    <p>&copy; 2026 [HUZAIFA]. All rights reserved.</p>
+    <p>
+      <a href="#home">Top</a> |
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a> |
+      <a href="mailto:your.email@example.com">Email</a>
+    </p>
+  </footer>
+
+</body>
+</html>
